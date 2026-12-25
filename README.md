@@ -1,11 +1,72 @@
-<h1 align="center">Hi 👋, I'm Harshita Lokhande</h1>
-<h3 align="center">Aspiring frontend developer from India</h3>
+# Harshita Lokhande
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/harshita-lokhande-b881b6299" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/harshita-lokhande-b881b6299" height="30" width="40" /></a>
-<a href="https://instagram.com/https://www.instagram.com/harshitalokhande010905?igsh=c2vpagw4ewpmnmzm" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="https://www.instagram.com/harshitalokhande010905?igsh=c2vpagw4ewpmnmzm" height="30" width="40" /></a>
-</p>
+Full-stack developer and Integrated M.Tech (Information Technology) student at IIPS, DAVV Indore. I build web applications end to end, from the database and API to the user interface, and I am currently learning data analytics with Python.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://canvasjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/Hardik0307/Hardik0307/master/assets/canvasjs-charts.svg" alt="canvasjs" width="40" height="40"/> </a> <a href="https://www.chartjs.org" target="_blank" rel="noreferrer"> <img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+## Portfolio
+
+My portfolio website is built with React, Tailwind CSS, Framer Motion and Three.js, and deployed on Vercel.
+
+https://portfolio-lake-pi-91.vercel.app
+
+## About Me
+
+I am in my 8th semester of a five-year Integrated B.Tech + M.Tech program at the International Institute of Professional Studies (IIPS), DAVV, Indore, with a CGPA of 9.20. I am from Dewas, Madhya Pradesh.
+
+Most of my work is in the MERN stack (MongoDB, Express, React, Node.js). I also like understanding how things work underneath, which is why I built a small database engine from scratch in Python. I am looking for an internship where I can work on real projects and learn from an engineering team.
+
+## Featured Projects
+
+### PCMS: Placement Cell Management System
+
+A web platform that manages a campus placement drive from announcement to offers. It supports six user roles (admin, Placement Officer, coordinator, volunteer, student and training staff), with access limited by drive assignment.
+
+- A rules engine checks student eligibility against company criteria and placement policy, and returns Eligible, Not Eligible or Requires Review with reasons.
+- Applications and offers follow fixed status transitions, with status history and an append-only audit log.
+- Interview queues update in real time using Socket.IO with JWT-authenticated connections and a polling fallback.
+- Backed by 1,811 automated tests across 75 suites (Jest, Supertest), including security and access-control tests.
+- Deployed with the client on Vercel, the API on Render and the database on MongoDB Atlas.
+
+**Tech:** React, Vite, Tailwind CSS, Node.js, Express, MongoDB, Socket.IO, Zod, JWT, Jest
+
+**Repository:** https://github.com/HarshitaLokhande/PCMS
+
+### pagedb: A Database Engine from Scratch
+
+A relational database engine written in Python to understand how queries, indexes and crash recovery actually work. All data lives in fixed-size 4096-byte pages inside a single file, indexed with a persistent B+ tree.
+
+- SQL support for CREATE, DROP and ALTER TABLE, INSERT, UPDATE, DELETE and SELECT, including joins, GROUP BY, HAVING, aggregates and subqueries.
+- A query planner with EXPLAIN, and secondary indexes.
+- Write-ahead logging with BEGIN, COMMIT and ROLLBACK, and crash recovery that preserves committed data.
+- A command-line shell and a Flask web interface that draws the B+ tree live as queries run.
+- 471 automated tests with pytest, including random tests against a Python dictionary, process-kill crash tests and fault-injection tests.
+
+**Tech:** Python (standard library for the engine), Flask, HTML, CSS, JavaScript, pytest
+
+**Repository:** https://github.com/HarshitaLokhande/pagedb
+
+## Technical Skills
+
+**Languages:** Python, JavaScript, C, C++, Java, SQL
+
+**Frontend:** HTML, CSS, React, Redux, Tailwind CSS
+
+**Backend and Databases:** Node.js, Express.js, REST APIs, MongoDB, MySQL
+
+**Data Analytics:** Pandas, NumPy, Matplotlib, Seaborn, Jupyter Notebook, Excel
+
+**Tools:** Git, GitHub, Postman, VS Code, Vercel, Render
+
+**Computer Science Fundamentals:** Data Structures and Algorithms, OOP, DBMS, Operating Systems, Computer Networks
+
+## Currently Learning
+
+- Data analytics with Python: cleaning, exploring and visualizing data
+- Building more projects that combine a web application with data insights
+
+## Contact
+
+- Email: harshitalokhande01@gmail.com
+- LinkedIn: https://www.linkedin.com/in/harshita-lokhande-b881b6299
+- GitHub: https://github.com/HarshitaLokhande
+
+Feel free to reach out about internships, collaboration or project ideas.
